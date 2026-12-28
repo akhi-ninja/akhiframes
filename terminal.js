@@ -18,7 +18,7 @@ function render(command) {
     }
   }
   status.textContent = command === 'whoami'
-    ? 'Akhil Gopinath · Enterprise Solution Architect · UI/UX Architecture'
+    ? 'Akhil Gopinath · Enterprise Solution Architect · UI/UX & Front-End Engineering'
     : valid ? (command === 'clear' ? '' : '$ ' + command)
     : 'Unknown command: ' + command + '. Type help for available commands.';
 }

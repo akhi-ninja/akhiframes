@@ -1,0 +1,23 @@
+.case-index {display:flex; flex-wrap:wrap; gap:.5rem 1.2rem; margin:1rem 0 2rem;}
+.case-index a,.ux-screen summary {text-decoration:underline; text-underline-offset:3px;}
+.ux-screen {margin:1.5rem 0; border:1px solid #bacac3; border-radius:12px; overflow:hidden; background:white; color:#172e28; font:1rem/1.5 system-ui,sans-serif;}
+.ux-screen .appbar {padding:.65rem 1.1rem; background:#183f37; color:white; font-size:.85rem; font-weight:600;}
+.ux-screen .surface {padding:clamp(.9rem,3vw,1.6rem);}
+.ux-screen .screen-title {font-weight:700; font-size:1.35rem; margin-bottom:1rem;}
+.ux-screen .columns {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr)); gap:.8rem;}
+.ux-screen .columns>div {background:#f4f7f5; padding:1rem; border:1px solid #d6e0db; border-radius:6px;}
+.ux-screen small {color:#39594f; font-weight:700;}
+.ux-screen .items {padding:0; list-style-position:inside; margin:.5rem 0;}
+.ux-screen li {padding:.45rem; border-bottom:1px solid #d6e0db;}
+.ux-screen b {display:block; font-size:.78rem;}
+.ux-screen .chosen {background:#daece2; border-left:3px solid #27775b;}
+.ux-screen dl {margin:.6rem 0;} .ux-screen dt {font-size:.78rem; color:#486158;}
+.ux-screen dd {margin:0 0 .6rem; font-weight:650;}
+.ux-screen summary {cursor:pointer; font-weight:600; color:#205e4b;}
+.ux-screen label,.ux-screen input {display:block; max-width:100%; margin-block:.25rem;}
+.ux-screen input {padding:.4rem; font:inherit;}
+.ux-screen .flow,.ux-screen .steps {display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-bottom:1rem;}
+.ux-screen .flow span {border:1px solid #91ada1; padding:.45rem; border-radius:4px;}
+.ux-screen .display-title {font:italic 1.65rem Georgia,serif; margin-block:.5rem;}
+.ux-screen .photo-slot {border:1px dashed #899b92; text-align:center; padding:1.2rem .3rem; margin-block:.65rem;}
+.ux-screen figcaption {padding:.8rem 1.1rem; background:#ecf1ed; color:#385247; font-size:.9rem;}
