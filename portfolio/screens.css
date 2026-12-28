@@ -45,3 +45,12 @@
 .walk .display-title {font:italic 1.5rem Georgia,serif;} .walk .photo-slot {border:1px dashed #83998d;padding:1rem .5rem;text-align:center;}
 .walk pre {white-space:pre-wrap;overflow-wrap:anywhere;}
 .mini-ui>div {display:flex;justify-content:space-between;gap:.5rem;border-top:1px solid #bbcfc4;padding:.3rem 0;font-size:.83rem;} .mini-ui.spacious>div {padding:.9rem 0;}
+
+.case-practice {margin:1.2rem 0; padding:1rem 1.25rem; border-left:3px solid #376951; background:#eef3ef;}
+.case-practice dt {font-weight:700; color:#214d3b;}
+.case-practice dd {margin:.15rem 0 .8rem;}
+.case-practice dd:last-child {margin-bottom:0;}
+.walk-heading h3 {margin:.2rem 0 .6rem;}
+#main [hidden] {display:none;}
+#main :focus-visible {outline:3px solid #205baa; outline-offset:3px;}
+@media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto;}}

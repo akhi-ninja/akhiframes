@@ -9,6 +9,7 @@ let attempt = 0;
 function resetPortfolio() {
   attempt++;
   studies.replaceChildren();
+  password.removeAttribute('aria-invalid');
   password.value = '';
   notice.textContent = '';
   lock.hidden = true;
@@ -20,6 +21,7 @@ gate.addEventListener('submit', async event => {
   event.preventDefault();
   const current = ++attempt;
   const secret = password.value;
+  password.removeAttribute('aria-invalid');
   password.value = '';
   notice.textContent = 'Opening portfolio…';
   try {
@@ -41,6 +43,7 @@ gate.addEventListener('submit', async event => {
   } catch (error) {
     if (attempt !== current) return;
     notice.textContent = error.name === 'OperationError' ? 'Incorrect password. Try again.' : 'Could not open the portfolio. Reload and try again.';
+    if (error.name === 'OperationError') password.setAttribute('aria-invalid', 'true');
     password.focus();
   }
 });
@@ -56,7 +59,7 @@ studies.addEventListener('click', event => {
   const target = steps.find(step => step.dataset.step === (reset ? 'start' : action.dataset.next));
   if (!target) return;
   for (const step of steps) step.hidden = step !== target;
-  const heading = target.querySelector('h4');
+  const heading = target.querySelector('h3');
   const history = walk.querySelector('[data-history]');
   if (reset) history.replaceChildren();
   const entry = document.createElement('li');
