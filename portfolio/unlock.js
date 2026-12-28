@@ -44,3 +44,23 @@ gate.addEventListener('submit', async event => {
     password.focus();
   }
 });
+
+// All scenario text and transition targets arrive inside the unlocked document.
+studies.addEventListener('click', event => {
+  const action = event.target.closest('button[data-next], button[data-reset]');
+  if (!action) return;
+  const walk = action.closest('.walk');
+  if (!walk) return;
+  const steps = [...walk.querySelectorAll('[data-step]')];
+  const reset = action.hasAttribute('data-reset');
+  const target = steps.find(step => step.dataset.step === (reset ? 'start' : action.dataset.next));
+  if (!target) return;
+  for (const step of steps) step.hidden = step !== target;
+  const heading = target.querySelector('h4');
+  const history = walk.querySelector('[data-history]');
+  if (reset) history.replaceChildren();
+  const entry = document.createElement('li');
+  entry.textContent = reset ? heading.textContent : action.textContent + ' → ' + heading.textContent;
+  history.append(entry);
+  heading.focus();
+});

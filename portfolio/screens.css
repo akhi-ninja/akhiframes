@@ -21,3 +21,27 @@
 .ux-screen .display-title {font:italic 1.65rem Georgia,serif; margin-block:.5rem;}
 .ux-screen .photo-slot {border:1px dashed #899b92; text-align:center; padding:1.2rem .3rem; margin-block:.65rem;}
 .ux-screen figcaption {padding:.8rem 1.1rem; background:#ecf1ed; color:#385247; font-size:.9rem;}
+.walk {margin:1.5rem 0 2rem;border:1px solid #b8c8c1;border-radius:12px;overflow:hidden;background:#fff;}
+.walk header,.walk-footer,.walk-actions {display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap;}
+.walk header {background:#193b34;color:#fff;padding:.7rem 1.15rem;font-weight:700;}
+.walk header code {color:#c2e2d4;font-size:.85rem;}
+.walk .design-rule {background:#e8efe9;margin:0;padding:.8rem 1.15rem;color:#314d41;}
+.walk [data-step] {padding:1rem clamp(.85rem,3vw,1.4rem);}
+.walk [hidden] {display:none;}
+.walk h4 {font-size:1.5rem;margin:.15rem 0 .5rem;line-height:1.2;}
+.walk small {font-weight:650;color:#426555;}
+.workbench {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:.8rem;margin:1rem 0;}
+.reference,.record {background:#f4f7f4;border:1px solid #cedbd2;padding:.9rem;border-radius:6px;min-width:0;}
+.record {background:#fff;}
+.walk dl {margin:.6rem 0;} .walk dt {font-size:.8rem;color:#506258;} .walk dd {margin:0 0 .5rem;font-weight:600;}
+.walk .reference>strong {display:block;margin:.5rem 0;}
+.walk-actions {justify-content:flex-start;}
+.walk button {padding:.55rem .8rem;background:#184c40;color:#fff;border:1px solid #184c40;border-radius:5px;cursor:pointer;font:inherit;line-height:1.4;}
+.walk button:focus-visible,.walk summary:focus-visible {outline:3px solid #2065aa;outline-offset:3px;}
+.walk-footer {border-top:1px solid #d4ded7;padding:.65rem 1rem;align-items:flex-start;}
+.walk-footer button {background:#fff;color:#244e42;}
+.walk summary {cursor:pointer;text-decoration:underline;} .walk-footer li {font-size:.85rem;}
+.pipeline {padding-left:1.5rem;} .pipeline li {padding:.35rem;} .active-node, .walk mark {background:#d4eacf;color:#173e28;}
+.walk .display-title {font:italic 1.5rem Georgia,serif;} .walk .photo-slot {border:1px dashed #83998d;padding:1rem .5rem;text-align:center;}
+.walk pre {white-space:pre-wrap;overflow-wrap:anywhere;}
+.mini-ui>div {display:flex;justify-content:space-between;gap:.5rem;border-top:1px solid #bbcfc4;padding:.3rem 0;font-size:.83rem;} .mini-ui.spacious>div {padding:.9rem 0;}
