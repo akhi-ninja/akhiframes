@@ -54,3 +54,38 @@
 #main [hidden] {display:none;}
 #main :focus-visible {outline:3px solid #205baa; outline-offset:3px;}
 @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto;}}
+
+/* Project palettes carry across the case overview, interactive states and supporting screen. */
+.marine {--accent:#183d62;--wash:#e8f2fa;--edge:#9ab7cb;}
+.violet {--accent:#59367f;--wash:#f2ebfa;--edge:#bca8d0;}
+.ocean {--accent:#075461;--wash:#e6f5f4;--edge:#93bfc2;}
+.berry {--accent:#762b49;--wash:#faedf1;--edge:#cea2b2;}
+.amber {--accent:#754318;--wash:#fcf2dd;--edge:#c9b183;}
+.indigo {--accent:#343c88;--wash:#edf0fc;--edge:#a4afd5;}
+.project-case .walk header,.project-case .ux-screen .appbar,.viewbar {background:var(--accent);color:white;}
+.project-case .case-practice,.project-case .walk .design-rule,.project-case .reference,.project-case .ux-screen figcaption {background:var(--wash);color:#242a34;}
+.project-case .case-practice,.project-case .walk,.project-case .ux-screen {border-color:var(--edge);}
+.project-case .walk button,.project-case .walk .active-node,.project-case .ux-screen .chosen {background:var(--accent);color:white;}
+.project-case .walk-footer button {background:white;color:var(--accent);border-color:var(--accent);}
+.new-view {margin:1.2rem 0;border:1px solid var(--edge);background:white;border-radius:12px;overflow:hidden;color:#202632;}
+.viewbar {padding:.55rem 1rem;font-weight:650;font-size:.85rem;}
+.viewbody {padding:clamp(.8rem,3vw,1.5rem);}
+.viewbody h3 {margin:0 0 1rem;font-size:1.45rem;}
+.new-view table {border-collapse:collapse;width:100%;font-size:clamp(.78rem,2vw,.95rem);}
+.new-view caption {text-align:left;font-weight:600;margin-bottom:.55rem;}
+.new-view thead,.layout-demo span,.ledger,.duo>div {background:var(--wash);}
+.new-view details {margin-top:.9rem;border-top:1px solid var(--edge);padding-top:.65rem;}
+.new-view summary {color:var(--accent);font-weight:650;cursor:pointer;}
+.new-view details p {margin:.6rem 0 0;}
+.duo,.delta {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:.75rem;}
+.duo>div,.ledger {padding:.85rem;border-radius:6px;border:1px solid var(--edge);}
+.duo strong,.ledger strong,.lineup small,.delta b,.delta s {display:block;}
+.duo code {font-size:.85rem;overflow-wrap:anywhere;}
+.lineup {list-style:none;padding:0;}
+.lineup li {display:flex;gap:1rem;padding:.7rem 0;border-top:1px solid var(--edge);}
+.lineup time {font-weight:700;color:var(--accent);}
+.berry .viewbody h3 {font-family:Georgia,serif;}
+.delta b {font-size:1.35rem;color:var(--accent);}
+.layout-demo {display:flex;gap:.35rem;margin-top:.5rem;}
+.layout-demo span {flex:1;border:1px solid var(--edge);padding:.45rem;font-size:.85rem;background:white;}
+.layout-demo.stacked {flex-direction:column;}
